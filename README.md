@@ -1,4 +1,4 @@
-<h2 align="left">Hi 👋! My name is Mohamed Hazem and I'm a Biomedical Engineer, from Egypt.</h2>
+<h2 align="left">Hi 👋! My name is Mohamed Hazem and I'm a Machine Learning Engineer, from Egypt.</h2>
 
 ###
 
