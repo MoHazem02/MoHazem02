@@ -1,8 +1,20 @@
 # Mohamed Hazem | AI Engineer & Software Engineer
 
-\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=AI+Engineer+%7C+Software+Engineer;Building+Intelligent+Systems+%26+AI+Agents;Machine+Learning+%7C+Computer+Vision+%7C+LLMs](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=600\&size=22\&duration=3000\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=650\&lines=AI+Engineer+%7C+Software+Engineer;Building+Intelligent+Systems+%26+AI+Agents;Machine+Learning+%7C+Computer+Vision+%7C+LLMs)" alt="Typing SVG" /> \</p>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=AI+Engineer+%7C+Software+Engineer;Building+Intelligent+Systems+%26+AI+Agents;Machine+Learning+%7C+Computer+Vision+%7C+LLMs" alt="Typing SVG" />
+</p>
 
-\<p align="center">   \<a href="[https://www.linkedin.com/in/mohamed-hazem01/](https://www.linkedin.com/in/mohamed-hazem01/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="mailto\:mohamed.abdelmaksood021\@eng-st.cu.edu.eg">     \<img src="[https://img.shields.io/badge/Email-Contact-D14836?style=flat-square&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-D14836?style=flat-square\&logo=gmail\&logoColor=white)" />   \</a>   \<a href="[https://github.com/MoHazem02](https://github.com/MoHazem02)">     \<img src="[https://img.shields.io/badge/GitHub-MoHazem02-181717?style=flat-square&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-MoHazem02-181717?style=flat-square\&logo=github\&logoColor=white)" />   \</a> \</p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/mohamed-hazem01/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:mohamed.abdelmaksood021@eng-st.cu.edu.eg">
+    <img src="https://img.shields.io/badge/Email-Contact-D14836?style=flat-square&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://github.com/MoHazem02">
+    <img src="https://img.shields.io/badge/GitHub-MoHazem02-181717?style=flat-square&logo=github&logoColor=white" />
+  </a>
+</p>
 
 ---
 
@@ -24,15 +36,15 @@ I enjoy taking ideas from research to implementation: designing ML pipelines, de
 
 **Languages & Software Engineering**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=python,cpp,js,linux,git,github](https://skillicons.dev/icons?i=python,cpp,js,linux,git,github)" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=python,cpp,js,linux,git,github" />
+</p>
 
 **AI, Machine Learning & Data**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,sklearn](https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,sklearn)" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,scikitlearn" />
+</p>
 
 **Areas of Focus**
 
@@ -54,12 +66,17 @@ Building software projects that combine algorithmic thinking, system design, and
 
 ### GitHub Statistics
 
-\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=MoHazem02&show_icons=true&theme=transparent&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=MoHazem02\&show_icons=true\&theme=transparent\&hide_border=true\&rank_icon=github)" alt="GitHub statistics" />   \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=MoHazem02&layout=compact&theme=transparent&hide_border=true&langs_count=6](https://github-readme-stats.vercel.app/api/top-langs/?username=MoHazem02\&layout=compact\&theme=transparent\&hide_border=true\&langs_count=6)" alt="Most used languages" /> \</p>
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=MoHazem02&show_icons=true&theme=transparent&hide_border=true&rank_icon=github" alt="GitHub statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MoHazem02&layout=compact&theme=transparent&hide_border=true&langs_count=6" alt="Most used languages" />
+</p>
 
-\<p align="center">   \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=MoHazem02&theme=transparent&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=MoHazem02\&theme=transparent\&hide_border=true)" alt="GitHub contribution streak" /> \</p>
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=MoHazem02&theme=transparent&hide_border=true" alt="GitHub contribution streak" />
+</p>
 
 ---
 
-\<p align="center">
-&#x20; \<i>Building at the intersection of intelligent systems and software engineering.\</i>
-\</p>
+<p align="center">
+  <i>Building at the intersection of intelligent systems and software engineering.</i>
+</p>
