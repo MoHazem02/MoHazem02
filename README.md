@@ -37,7 +37,7 @@ I enjoy taking ideas from research to implementation: designing ML pipelines, de
 **Languages & Software Engineering**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,cpp,js,linux,git,github" />
+  <img src="https://skillicons.dev/icons?i=python,cpp,js,rust,linux,git,github" />
 </p>
 
 **AI, Machine Learning & Data**
